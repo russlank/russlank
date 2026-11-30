@@ -55,6 +55,7 @@ Here are a few projects you might find interesting. The libraries and tools addr
 | [**Bin X-ray**](https://github.com/russlank/BinXray) | A native C++ tool for interactive binary analysis, revealing hidden structures and patterns through 2D byte-pair and 3D byte-trigram visualization, integrated hex inspection and bitmap navigation. |
 | [**Backup Cleanup**](https://github.com/russlank/backup-cleanup) | A cross-platform Go utility for automated SQL Server backup retention using configurable Grandfather-Father-Son (GFS) policies, with dry-run support and compatibility with [Ola Hallengren's maintenance solution](https://github.com/olahallengren/sql-server-maintenance-solution). |
 | [**Azure Survey**](https://github.com/russlank/azure-survey) | A Go-based utility for exploring Azure subscription inventories, networking, resource exposure and governance signals. |
+| [**GitLab Backup Explorer**](https://github.com/russlank/gitlab-backup-explorer) | A standalone Go CLI for exploring, inspecting, verifying and selectively recovering Git repositories from GitLab backup archives — without restoring GitLab, running PostgreSQL or unpacking the entire archive. |
 
 ### 🔬 Distributed systems playground
 
