@@ -82,6 +82,12 @@ The idea is to move beyond builds and tests, exploring how engineering policies
 can become independently evaluated and enforceable parts of the software
 delivery process.
 
+### 🌐 Self-hosted applications
+
+| Project | What it's about |
+| :--- | :--- |
+| [**Meety**](https://github.com/russlank/meety) | Lightweight, self-hosted voice and video meetings with screen sharing and ephemeral meeting rooms. No accounts, no installation, no database and no external communication services — just share a link and meet. Built with .NET, React, WebRTC and LiveKit. *(Under active development — not yet released.)* |
+
 ## 🌐 Live projects & experiments
 
 Not everything I build ends up in a public source code repository.
