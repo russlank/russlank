@@ -86,7 +86,7 @@ delivery process.
 
 | Project | What it's about |
 | :--- | :--- |
-| [**Meety**](https://github.com/russlank/meety) | A lightweight, self-hosted voice and video conferencing application with screen sharing, temporary meeting rooms and privacy-conscious media controls. No accounts, no installation, no database and no external communication services — just share a link and meet. Built with .NET, React, WebRTC and LiveKit, with Docker Compose and Traefik for deployment. |
+| [**Meety**](https://github.com/russlank/meety) | **Meet, simply.** — A lightweight, self-hosted voice and video conferencing application with screen sharing, ephemeral meeting rooms and privacy-conscious media controls. No accounts, no client installation, no database and no external communication services. Built with .NET, React, WebRTC and LiveKit, with Docker Compose and Kubernetes deployment support. Available on [Docker Hub](https://hub.docker.com/r/russlank/meety). |
 
 ## 🌐 Live projects & experiments
 
