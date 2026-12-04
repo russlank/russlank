@@ -57,6 +57,12 @@ Here are a few projects you might find interesting. The libraries and tools addr
 | [**Azure Survey**](https://github.com/russlank/azure-survey) | A Go-based utility for exploring Azure subscription inventories, networking, resource exposure and governance signals. |
 | [**GitLab Backup Explorer**](https://github.com/russlank/gitlab-backup-explorer) | A standalone Go CLI for exploring, inspecting, verifying and selectively recovering Git repositories from GitLab backup archives — without restoring GitLab, running PostgreSQL or unpacking the entire archive. |
 
+### 🌐 Self-hosted applications
+
+| Project | What it's about |
+| :--- | :--- |
+| [**Meety**](https://github.com/russlank/meety) | **Meet, simply.** — A lightweight, self-hosted voice and video conferencing application with screen sharing, ephemeral meeting rooms and privacy-conscious media controls. No accounts, no client installation, no database and no external communication services. Built with .NET, React, WebRTC and LiveKit, with Docker Compose and Kubernetes deployment support. Available on [Docker Hub](https://hub.docker.com/r/russlank/meety). |
+
 ### 🔬 Distributed systems playground
 
 I like exploring the less obvious side of distributed systems: what happens when messages arrive twice, a service crashes mid-operation, a workflow outlives its worker, or a database becomes temporarily unavailable?
@@ -81,12 +87,6 @@ evaluating its quality, correctness and compliance with engineering principles.
 The idea is to move beyond builds and tests, exploring how engineering policies
 can become independently evaluated and enforceable parts of the software
 delivery process.
-
-### 🌐 Self-hosted applications
-
-| Project | What it's about |
-| :--- | :--- |
-| [**Meety**](https://github.com/russlank/meety) | **Meet, simply.** — A lightweight, self-hosted voice and video conferencing application with screen sharing, ephemeral meeting rooms and privacy-conscious media controls. No accounts, no client installation, no database and no external communication services. Built with .NET, React, WebRTC and LiveKit, with Docker Compose and Kubernetes deployment support. Available on [Docker Hub](https://hub.docker.com/r/russlank/meety). |
 
 ## 🌐 Live projects & experiments
 
