@@ -59,9 +59,9 @@ Here are a few projects you might find interesting. The libraries and tools addr
 
 ### 🌐 Self-hosted applications
 
-| Project | What it's about | Docker Hub |
-| :--- | :--- | :--- |
-| [**Meety**](https://github.com/russlank/meety) | **Meet, simply.** — A lightweight, self-hosted voice and video conferencing application with screen sharing, ephemeral meeting rooms and privacy-conscious media controls. No accounts, no client installation, no database and no external communication services. Built with .NET, React, WebRTC and LiveKit, with Docker Compose and Kubernetes deployment support. | [![Release](https://img.shields.io/docker/v/russlank/meety?sort=semver&style=flat-square&logo=docker&label=Release&color=0d9488)](https://hub.docker.com/r/russlank/meety/tags)<br>[![Docker Pulls](https://img.shields.io/docker/pulls/russlank/meety?style=flat-square&logo=docker&label=Pulls&color=2496ED)](https://hub.docker.com/r/russlank/meety) |
+| Project | What it's about |
+| :--- | :--- |
+| [**Meety**](https://github.com/russlank/meety) | **Meet, simply.** — A lightweight, self-hosted voice and video conferencing application with screen sharing, ephemeral meeting rooms and privacy-conscious media controls. No accounts, no client installation, no database and no external communication services. Built with .NET, React, WebRTC and LiveKit, with Docker Compose and Kubernetes deployment support.<br><br>[![Release](https://img.shields.io/docker/v/russlank/meety?sort=semver&style=flat-square&logo=docker&label=Release&color=0d9488)](https://hub.docker.com/r/russlank/meety/tags) [![Docker Pulls](https://img.shields.io/docker/pulls/russlank/meety?style=flat-square&logo=docker&label=Pulls&color=2496ED)](https://hub.docker.com/r/russlank/meety) |
 
 ### 🔬 Distributed systems playground
 
