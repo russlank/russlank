@@ -16,29 +16,35 @@
 
 I'm Russlan, a software engineer, architect and open-source enthusiast based in Sweden 🇸🇪.
 
-My journey through computing spans several generations of technology — from the days of DOS, 8-bit microcontrollers and writing software close to the hardware, to modern distributed systems and cloud-native architectures. Along the way, I've ventured into embedded systems, industrial automation, computer graphics, compiler construction, database internals, networking, infrastructure and application development.
+My journey through computing spans several generations of technology — from DOS, 8-bit microcontrollers and industrial automation to modern distributed systems and cloud-native architectures. Along the way, I've ventured into computer graphics, compiler construction, database internals, networking, infrastructure and application development.
 
-I've always enjoyed building things from the ground up — from bits and bytes to distributed systems. What keeps me going is curiosity, the joy of solving interesting problems and a fascination with how things work under the hood. I value simplicity, performance, reliability and good engineering, regardless of the technology or scale.
+I've always enjoyed building things from the ground up — from bits and bytes to distributed systems. I value curiosity, simplicity, performance, reliability and good engineering, regardless of the technology or scale.
 
-This is my little corner of GitHub: a place where old ideas meet new ones, where experiments turn into useful tools, and where I share some of the things I've built and learned along the way.
+This is my little corner of GitHub — where old ideas meet new ones, experiments become useful tools, and I share some of what I've built and learned along the way.
 
 Feel free to look around, experiment, contribute or simply say hello!
 
-## 🛠️ Things I like to build
+## 🚀 Featured initiative — [Meety Labs](https://github.com/meety-labs)
 
-- **Libraries and developer tools** that make everyday engineering a little easier.
-- **Distributed systems** that behave predictably even when things go wrong.
-- **Languages, parsers and code generators** that turn ideas into useful abstractions.
-- **Cloud and infrastructure tooling** that makes complex environments easier to understand and operate.
-- **Experiments and proofs of concept** that turn architectural questions into something we can actually run, break and learn from.
-- **Systems and storage engines** — exploring data structures, indexing algorithms, storage internals and low-level programming.
-- **AI-assisted engineering and governance tooling** that helps make AI-driven software development more reliable, verifiable and accountable.
+**Open communication. Simple by design. Independent by choice.**
 
-## 📦 Open-source projects
+An evolving open-source ecosystem of self-hosted communication tools and reusable engineering foundations.
 
-Here are a few projects you might find interesting. The libraries and tools address concrete problems; the PoCs are hands-on explorations rather than production-ready applications.
+| Project | What it's about |
+| :--- | :--- |
+| [**Meety**](https://github.com/russlank/meety) | **Meet, simply.** — A lightweight, self-hosted voice and video conferencing platform with screen sharing, temporary and scheduled meetings, privacy-conscious media controls and an integration API for external applications. No accounts, no client installation and no database required. Built with .NET, React, WebRTC and LiveKit, with Docker Compose and Kubernetes deployment support.<br><br>[![Release](https://img.shields.io/docker/v/russlank/meety?sort=semver&style=flat-square&logo=docker&label=Release&color=0d9488)](https://hub.docker.com/r/russlank/meety/tags) [![Docker Pulls](https://img.shields.io/docker/pulls/russlank/meety?style=flat-square&logo=docker&label=Pulls&color=2496ED)](https://hub.docker.com/r/russlank/meety) |
+| [**Meety Nexus**](https://github.com/russlank/meety-nexus) | **Call people on your own server.** — A self-hosted communication platform powered by Meety, with audio and video calling, real-time signaling, multi-device support, personal directory and call history. Includes a dedicated administration portal and a client-independent API. Built with .NET, PostgreSQL, React and Server-Sent Events, with Docker Compose deployment support.<br><br>[![Release](https://img.shields.io/docker/v/russlank/meety-nexus?sort=semver&style=flat-square&logo=docker&label=Release&color=0d9488)](https://hub.docker.com/r/russlank/meety-nexus/tags) [![Docker Pulls](https://img.shields.io/docker/pulls/russlank/meety-nexus?style=flat-square&logo=docker&label=Pulls&color=2496ED)](https://hub.docker.com/r/russlank/meety-nexus) |
+| [**Meety Nexus UI**](https://github.com/russlank/meety-nexus-ui) | Independently versioned React components, layouts, themes and design tokens, packaged as `@meety-labs/ui`. A shared design foundation for Meety applications, with compiled CSS that needs no Tailwind configuration in the consuming app.<br><br>[![Release](https://img.shields.io/github/v/release/russlank/meety-nexus-ui?sort=semver&style=flat-square&logo=github&label=Release&color=0d9488)](https://github.com/russlank/meety-nexus-ui/releases/latest) |
+| [**Meety Nexus Desktop**](https://github.com/russlank/meety-nexus-desktop) | An upcoming Electron-based desktop client with planned native notifications, tray integration and shared communication and UI foundations. **In development — not released.** |
 
-### The Xpress family — reusable .NET libraries
+[Explore Meety Labs →](https://github.com/meety-labs)
+
+## 📦 Explore my projects
+
+Libraries, tools, experiments and ideas from across my engineering journey. The libraries and tools address concrete problems; the PoCs are hands-on explorations rather than production-ready applications. Expand any category to explore further.
+
+<details>
+<summary><b>📦 The Xpress family — reusable .NET libraries</b></summary>
 
 | Project | What it's for | NuGet |
 | :--- | :--- | :--- |
@@ -46,7 +52,10 @@ Here are a few projects you might find interesting. The libraries and tools addr
 | [**XpressWork**](https://github.com/russlank/XpressWork) | In-memory background work with safe DI scopes, context propagation, debounce and throttle scheduling. | [![NuGet](https://img.shields.io/nuget/v/XpressWork?label=NuGet&style=flat-square&color=1766ad)](https://www.nuget.org/packages/XpressWork/) |
 | [**XpressCache**](https://github.com/russlank/XpressCache) | Concurrent in-memory caching with single-flight loading to prevent cache stampedes. | [![NuGet](https://img.shields.io/nuget/v/XpressCache?label=NuGet&style=flat-square&color=1766ad)](https://www.nuget.org/packages/XpressCache/) |
 
-### Systems, languages & developer tools
+</details>
+
+<details>
+<summary><b>🛠️ Systems, languages &amp; developer tools — compilers, binary analysis and infrastructure</b></summary>
 
 | Project | What it's about |
 | :--- | :--- |
@@ -57,14 +66,10 @@ Here are a few projects you might find interesting. The libraries and tools addr
 | [**Azure Survey**](https://github.com/russlank/azure-survey) | A Go-based utility for exploring Azure subscription inventories, networking, resource exposure and governance signals. |
 | [**GitLab Backup Explorer**](https://github.com/russlank/gitlab-backup-explorer) | A standalone Go CLI for exploring, inspecting, verifying and selectively recovering Git repositories from GitLab backup archives — without restoring GitLab, running PostgreSQL or unpacking the entire archive. |
 
-### 🌐 Self-hosted applications
+</details>
 
-| Project | What it's about |
-| :--- | :--- |
-| [**Meety**](https://github.com/russlank/meety) | **Meet, simply.** — A lightweight, self-hosted voice and video conferencing platform with screen sharing, ephemeral meeting rooms, privacy-conscious media controls and an integration API for external applications. No accounts, no client installation and no database required. Built with .NET, React, WebRTC and LiveKit, with Docker Compose and Kubernetes deployment support.<br><br>[![Release](https://img.shields.io/docker/v/russlank/meety?sort=semver&style=flat-square&logo=docker&label=Release&color=0d9488)](https://hub.docker.com/r/russlank/meety/tags) [![Docker Pulls](https://img.shields.io/docker/pulls/russlank/meety?style=flat-square&logo=docker&label=Pulls&color=2496ED)](https://hub.docker.com/r/russlank/meety) |
-| [**Meety Nexus**](https://github.com/russlank/meety-nexus) | **Where connections begin.** — A self-hosted communication platform powered by Meety, with audio and video calling, real-time signaling, multi-device support, personal directory and call history. Includes a dedicated administration portal and a client-independent API. Built with .NET, PostgreSQL, React and Server-Sent Events, with Docker Compose deployment support.<br><br>[![Release](https://img.shields.io/docker/v/russlank/meety-nexus?sort=semver&style=flat-square&logo=docker&label=Release&color=0d9488)](https://hub.docker.com/r/russlank/meety-nexus/tags) [![Docker Pulls](https://img.shields.io/docker/pulls/russlank/meety-nexus?style=flat-square&logo=docker&label=Pulls&color=2496ED)](https://hub.docker.com/r/russlank/meety-nexus) |
-
-### 🔬 Distributed systems playground
+<details>
+<summary><b>🔬 Distributed systems playground — workflows, events and failure recovery</b></summary>
 
 I like exploring the less obvious side of distributed systems: what happens when messages arrive twice, a service crashes mid-operation, a workflow outlives its worker, or a database becomes temporarily unavailable?
 
@@ -75,7 +80,10 @@ I like exploring the less obvious side of distributed systems: what happens when
 
 Both projects use synthetic data and provide reproducible scenarios for exploring architectural trade-offs and failure recovery.
 
-### 🤖 AI-assisted engineering & governance
+</details>
+
+<details>
+<summary><b>🤖 AI-assisted engineering &amp; governance — quality gates and verification</b></summary>
 
 I'm interested in exploring how AI can complement established software
 engineering practices — not just by generating code, but also by independently
@@ -89,7 +97,10 @@ The idea is to move beyond builds and tests, exploring how engineering policies
 can become independently evaluated and enforceable parts of the software
 delivery process.
 
-## 🌐 Live projects & experiments
+</details>
+
+<details>
+<summary><b>🌐 Live projects &amp; experiments</b></summary>
 
 Not everything I build ends up in a public source code repository.
 Some projects become publicly accessible applications — built to solve
@@ -102,7 +113,10 @@ something useful.
 | [**DigixAssistant**](https://assistant.digixoil.se/) | A privacy-first collection of browser-based developer and everyday utilities, including code formatting, file comparison, encoding, JWT inspection, hashing, regular expressions, cron expressions, image conversion and more. |
 | [**Gap Challenge**](https://gap-challenge.digixoil.se/) | An interactive browser-based game exploring logical reasoning and problem-solving. |
 
-## 🕰️ From the archives — earlier projects
+</details>
+
+<details>
+<summary><b>🕰️ From the archives — database, compiler, graphics and industrial projects</b></summary>
 
 A little trip down memory lane! Over the years, I've enjoyed exploring 
 different areas of computing, from low-level programming and database 
@@ -121,8 +135,10 @@ historical and educational purposes.
 | [**UDraw**](https://github.com/russlank/UDraw) | A DOS-based graphical design and robotic control system featuring a custom object-oriented touch-screen HMI for industrial computers. Integrates interactive drawing preparation, constrained trajectory optimization, coordinate transformation and motion discretization to convert two-dimensional designs into machine instructions synchronized with the continuous advancement of a textile surface, compensating for material movement while respecting the mechanical constraints of the drawing robot. |
 | [**UCDT**](https://github.com/russlank/UCDT) | Universal Compiler Development Tool — a Pascal-based scanner and parser generation tool, similar in spirit to Lex and Yacc, and one of the inspirations behind my more recent [LangForge](https://github.com/russlank/lang-forge) project. |
 
+</details>
+
 <details>
-  <summary>🔌 Early embedded systems & microcontroller projects</summary>
+<summary><b>🔌 Early embedded systems &amp; microcontroller projects</b></summary>
 
 Long before my explorations of modern distributed systems and cloud
 infrastructure, I enjoyed working much closer to the hardware — designing
@@ -141,9 +157,6 @@ educational purposes.
 | [**Electronic Thermometer**](https://github.com/russlank/eThermometer-using-DS18B20-MCS-51) | Digital temperature measurement using an MCS-51 microcontroller and a DS18B20 temperature sensor. |
 | [**FreeRTOS Template for ATmega328P**](https://github.com/russlank/FreeRTOS710-template-for-ATmega328P) | A resource-conscious embedded development template integrating FreeRTOS 7.1.0 with the ATmega328P, providing a foundation for real-time application development, preemptive multitasking, priority-based scheduling and inter-task synchronization on an 8-bit microcontroller with just 2 KB of SRAM. |
 
-</details>
-
-
 Some ideas never really get old — they just find new ways to evolve. 
 Revisiting these projects is both a nostalgic experience and a reminder 
 of how much we can learn from the foundations of computing.
@@ -152,7 +165,27 @@ of how much we can learn from the foundations of computing.
   <a href="https://github.com/russlank?tab=repositories&type=source"><b>Explore all my repositories →</b></a>
 </p>
 
-## 💻 My toolbox
+</details>
+
+## Engineering interests
+
+I enjoy building software that is understandable, reliable and maintainable. I value clear architectural boundaries, pragmatic trade-offs, automated verification and continuous improvement alongside product development.
+
+<details>
+<summary><b>🛠️ Things I like to build</b></summary>
+
+- **Libraries and developer tools** that make everyday engineering a little easier.
+- **Distributed systems** that behave predictably even when things go wrong.
+- **Languages, parsers and code generators** that turn ideas into useful abstractions.
+- **Cloud and infrastructure tooling** that makes complex environments easier to understand and operate.
+- **Experiments and proofs of concept** that turn architectural questions into something we can actually run, break and learn from.
+- **Systems and storage engines** — exploring data structures, indexing algorithms, storage internals and low-level programming.
+- **AI-assisted engineering and governance tooling** that helps make AI-driven software development more reliable, verifiable and accountable.
+
+</details>
+
+<details>
+<summary><b>💻 My toolbox — languages, platforms and technologies</b></summary>
 
 My toolbox has evolved over the years, from low-level programming, networking and traditional IT infrastructure to modern application development, distributed systems and cloud-native technologies.
 
@@ -167,9 +200,6 @@ While .NET and C# are at the heart of much of my work, I enjoy exploring differe
       src="https://skillicons.dev/icons?i=cs,dotnet,c,cpp,java,go,php,dart,js,ts,py,nodejs,angular,nextjs,react,redux,jquery,linux,windows,azure,docker,kubernetes,nginx,kafka,rabbitmq,redis,mongodb,postgres,mysql,sqlite,grafana,prometheus,git,gitlab,github,githubactions,ansible,terraform,powershell,bash&amp;perline=10&amp;theme=dark">
   </picture>
 </p>
-
-<details>
-  <summary>A closer look at my toolbox</summary>
 
 | Area | Technologies & interests |
 | :--- | :--- |
