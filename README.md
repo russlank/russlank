@@ -30,12 +30,17 @@ Feel free to look around, experiment, contribute or simply say hello!
 
 An evolving open-source ecosystem of self-hosted communication tools and reusable engineering foundations.
 
+<details>
+<summary><b>Explore the Meety ecosystem</b></summary>
+
 | Project | What it's about |
 | :--- | :--- |
 | [**Meety**](https://github.com/russlank/meety) | **Meet, simply.** — A lightweight, self-hosted voice and video conferencing platform with screen sharing, temporary and scheduled meetings, privacy-conscious media controls and an integration API for external applications. No accounts, no client installation and no database required. Built with .NET, React, WebRTC and LiveKit, with Docker Compose and Kubernetes deployment support.<br><br>[![Release](https://img.shields.io/docker/v/russlank/meety?sort=semver&style=flat-square&logo=docker&label=Release&color=0d9488)](https://hub.docker.com/r/russlank/meety/tags) [![Docker Pulls](https://img.shields.io/docker/pulls/russlank/meety?style=flat-square&logo=docker&label=Pulls&color=2496ED)](https://hub.docker.com/r/russlank/meety) |
 | [**Meety Nexus**](https://github.com/russlank/meety-nexus) | **Call people on your own server.** — A self-hosted communication platform powered by Meety, with audio and video calling, real-time signaling, multi-device support, personal directory and call history. Includes a dedicated administration portal and a client-independent API. Built with .NET, PostgreSQL, React and Server-Sent Events, with Docker Compose deployment support.<br><br>[![Release](https://img.shields.io/docker/v/russlank/meety-nexus?sort=semver&style=flat-square&logo=docker&label=Release&color=0d9488)](https://hub.docker.com/r/russlank/meety-nexus/tags) [![Docker Pulls](https://img.shields.io/docker/pulls/russlank/meety-nexus?style=flat-square&logo=docker&label=Pulls&color=2496ED)](https://hub.docker.com/r/russlank/meety-nexus) |
 | [**Meety Nexus UI**](https://github.com/russlank/meety-nexus-ui) | Independently versioned React components, layouts, themes and design tokens, packaged as `@meety-labs/ui`. A shared design foundation for Meety applications, with compiled CSS that needs no Tailwind configuration in the consuming app.<br><br>[![Release](https://img.shields.io/github/v/release/russlank/meety-nexus-ui?sort=semver&style=flat-square&logo=github&label=Release&color=0d9488)](https://github.com/russlank/meety-nexus-ui/releases/latest) |
 | [**Meety Nexus Desktop**](https://github.com/russlank/meety-nexus-desktop) | An upcoming Electron-based desktop client with planned native notifications, tray integration and shared communication and UI foundations. **In development — not released.** |
+
+</details>
 
 [Explore Meety Labs →](https://github.com/meety-labs)
 
