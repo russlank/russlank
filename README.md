@@ -44,6 +44,12 @@ The idea is to make it easier to talk, exchange ideas and work together in real 
 
 ## Explore my projects
 
+### 🧠 [BrainTornado](https://github.com/russlank/brain-tornado)
+
+**Think in branches.** A lightweight, open-source mind mapping and visual brainstorming editor with Markdown import/export, interactive SVG and an embeddable TypeScript engine. Build and reorganize ideas visually, with undo/redo and no account or backend required. Everything stays on your device.
+
+[Try the live preview](https://brain.digixoil.se/) · [Source code](https://github.com/russlank/brain-tornado) · [Releases](https://github.com/russlank/brain-tornado/releases)
+
 <details>
 <summary><b>📦 Xpress libraries for .NET</b></summary>
 
