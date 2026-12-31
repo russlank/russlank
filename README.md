@@ -97,7 +97,7 @@ Compare three pull requests that add the same greeting feature. One puts it [beh
 
 | Project | What you can do |
 | :--- | :--- |
-| [**BrainTornado**](https://github.com/russlank/brain-tornado) | **Think in branches.** An open-source, local-first visual brainstorming and mind mapping editor, built around a reusable TypeScript document engine, interactive SVG rendering and transactional editing. Supports Markdown import/export and currently runs entirely in the browser, without requiring a backend.<br><br>[Try it online](https://brain.digixoil.se/) · [Releases](https://github.com/russlank/brain-tornado/releases) |
+| [**BrainTornado**](https://github.com/russlank/brain-tornado) | **Think in branches.** An open-source, local-first progressive web app (PWA) for visual brainstorming and mind mapping, built around a reusable TypeScript document engine, interactive SVG rendering and transactional editing. Supports Markdown import/export and currently runs entirely in the browser, without requiring a backend.<br><br>[Try it online](https://brain.digixoil.se/) · [Releases](https://github.com/russlank/brain-tornado/releases) |
 | [**Electricity Price Clock**](https://utils.digixoil.se/clock) | Compare electricity prices across Sweden’s four pricing zones and see when power costs less. |
 | [**DigixAssistant**](https://assistant.digixoil.se/) | Format code, compare files, inspect JWTs, try regular expressions and convert images in the browser. |
 | [**Gap Challenge**](https://gap-challenge.digixoil.se/) | Try a browser game built around logical reasoning and problem-solving. |
